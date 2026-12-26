@@ -16,8 +16,9 @@
 | Project | Description | Stack | Access |
 | :--- | :--- | :--- | :--- |
 | **[PropertyManager_App](https://github.com/atatiii/PropertyManager_App)** | Property & tenant management application | Python, SQL | Public |
-| **WooForge** | Internal WooCommerce plugin & store automation toolkit | PHP 8.1+, WooCommerce HPOS | Private Source |
-| **FreelanceSniper** | Automated freelance job monitor & Telegram alert bot | Python, aiogram v3, SQLite | Private Source |
+| **[WooForge](https://atatiii.github.io/projects/wooforge)** | Internal WooCommerce plugin & store automation toolkit | PHP 8.1+, WooCommerce HPOS | Private Source · Case Study |
+| **[FreelanceSniper](https://atatiii.github.io/projects/freelance-sniper)** | Automated freelance job monitor & Telegram alert bot | Python, aiogram v3, SQLite | Private Source · Case Study |
+| **[Bloodborne Archival Showcase](https://github.com/atatiii/bloodborne-showcase)** | Interactive gothic archival showcase with elevation maps, Insight 00/40/99 toggle & character dossiers | React, TypeScript, GSAP | Public |
 | **telegram-bot-starter** | Reusable production template for `aiogram v3` bots | Python 3.12, aiogram v3, systemd | Private Source |
 
 ---
@@ -33,6 +34,8 @@
   <img src="https://img.shields.io/badge/SQLite-SQL-6fe9e2?style=flat-square&labelColor=0c2334&logo=sqlite&logoColor=6fe9e2" alt="SQLite" />
   <img src="https://img.shields.io/badge/SQL%20Server-T--SQL-6fe9e2?style=flat-square&labelColor=0c2334" alt="SQL Server" />
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-6fe9e2?style=flat-square&labelColor=0c2334&logo=javascript&logoColor=6fe9e2" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-5-6fe9e2?style=flat-square&labelColor=0c2334&logo=typescript&logoColor=6fe9e2" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-19-6fe9e2?style=flat-square&labelColor=0c2334&logo=react&logoColor=6fe9e2" alt="React" />
   <img src="https://img.shields.io/badge/Linux-systemd-6fe9e2?style=flat-square&labelColor=0c2334&logo=linux&logoColor=6fe9e2" alt="Linux / systemd" />
 </p>
 
